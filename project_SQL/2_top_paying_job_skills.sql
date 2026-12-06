@@ -36,11 +36,3 @@ INNER JOIN skills_job_dim skill_id
 ON jobs.job_id=skill_id.job_id
 INNER JOIN skills_dim skill
 ON skill_id.skill_id=skill.skill_id
--- GROUP BY
---     skills,
---     jobs.job_id,
---     jobs.job_title,
---     jobs.job_posted_date,
---     jobs.salary_year_avg,
---     jobs.company_name
-LIMIT 10
