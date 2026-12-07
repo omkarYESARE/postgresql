@@ -52,7 +52,8 @@ Here's the breakdown of the top data analyst jobs in 2023:
 - **Diverse Employers:** Companies like SmartAsset, Meta, and AT&T are among those offering high salaries, showing a broad interest across different industries.
 - **Job Title Variety:** There's a high diversity in job titles, from Data Analyst to Director of Analytics, reflecting varied roles and specializations within data analytics.
 
-![top paying roles](assets\top_paying_jobs_bar_chart_dark.png)
+![top paying roles](assets/top_paying_jobs_bar_chart_dark.png)
+
 
 *Bar graph visualizing the salary for the top 10 salaries for data analysts; ChatGPT generated this graph from my SQL query results*
 
@@ -97,7 +98,7 @@ ON skill_id.skill_id=skill.skill_id
 - Flow, R, Word – 2 occurrences each
 - Remaining skills – 1 occurrence each
 
-![top skills](assets\MatplotlibChart.png)
+![top skills](assets/MatplotlibChart.png)
 
 ### 3. In-Demand Skills for Data Analysts
 
